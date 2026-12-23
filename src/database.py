@@ -106,3 +106,4 @@ def save_aircraft(state, country_id):
 
     cursor.close()
     conn.close()
+

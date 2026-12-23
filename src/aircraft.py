@@ -129,3 +129,4 @@ def process_aircraft():
                 break
 
     print(f"Сохранено позиций: {saved}")
+
