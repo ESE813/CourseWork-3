@@ -167,3 +167,4 @@ class DBManager:
 
         if self.conn and not self.conn.closed:
             self.conn.close()
+

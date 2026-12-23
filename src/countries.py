@@ -75,3 +75,4 @@ def load_countries():
             print(f"Ошибка API: {error}")
 
         time.sleep(1.1)
+
